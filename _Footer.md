@@ -1,0 +1,1 @@
+Footer contains logos and contact info
